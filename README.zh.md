@@ -94,3 +94,7 @@ pnpm dsh web
 [MIT](LICENSE)
 
 第三方依赖及其许可证见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+## 分支增量的许可
+
+上游内容继续适用[原 MIT 许可](LICENSE)。[MITNC-1.0](LICENSE-MITNC) 仅适用于[许可范围](LICENSE-MITNC-SCOPE.md)所列 Aceared0829 的原创贡献。此前版本已授予的许可继续按当时的条款适用。

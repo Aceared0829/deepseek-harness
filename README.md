@@ -75,3 +75,7 @@ For agents, follow [AGENTS.md](AGENTS.md).
 [MIT](LICENSE)
 
 Third-party dependencies and their licenses are disclosed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## Licensing of fork contributions
+
+The [upstream MIT license](LICENSE) applies to upstream work. [MITNC-1.0](LICENSE-MITNC) applies only to the Aceared0829 contributions listed in [License scope](LICENSE-MITNC-SCOPE.md). Earlier versions remain available under the terms under which they were received.
